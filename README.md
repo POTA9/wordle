@@ -5,7 +5,7 @@
 
 ![Вордли баннер](https://img.shields.io/badge/Status-Active-success) ![JavaScript](https://img.shields.io/badge/1%25-JavaScript-yellow) ![Tailwind CSS](https://img.shields.io/badge/Styles-Tailwind%20CSS-blue)
 
-[Поиграть](https://pota9.github.io/wordle/)
+🎮[Поиграть](https://pota9.github.io/wordle/)
 
 ## 🎮 Особенности игры
 
